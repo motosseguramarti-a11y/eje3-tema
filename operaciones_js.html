@@ -1,0 +1,16 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ejercicio 2 — Operaciones</title></head><body><h1>Ejercicio 2: Operaciones básicas</h1><p>Pulsa el botón para introducir dos números.</p><button id="iniciar">Calcular</button><p><a href="index.html">Volver al índice</a></p><script>
+  document.getElementById('iniciar').addEventListener('click', function () {
+    let texto1 = prompt('Introduce el primer número:');
+    if (texto1 === null) return;
+    let texto2 = prompt('Introduce el segundo número:');
+    if (texto2 === null) return;
+    let num1 = Number(texto1), num2 = Number(texto2);
+    if (texto1.trim() === '' || texto2.trim() === '' || !Number.isFinite(num1) || !Number.isFinite(num2)) {
+      alert('Debes introducir dos números válidos.'); return;
+    }
+    alert('Suma: ' + (num1 + num2));
+    alert('Resta: ' + (num1 - num2));
+    alert('Multiplicación: ' + (num1 * num2));
+    alert('División: ' + (num2 === 0 ? 'No se puede dividir entre cero.' : num1 / num2));
+  });
+</script></body></html>
