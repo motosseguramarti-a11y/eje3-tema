@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ejercicio 5 — Repeticiones</title></head><body><h1>Ejercicio 5: Contar números</h1><p>Introduce un número inicial y otro final. Se mostrará cada número en una ventana.</p><button id="iniciar">Empezar a contar</button><p><a href="index.html">Volver al índice</a></p><script>
+  document.getElementById('iniciar').addEventListener('click', function () {
+    let texto1 = prompt('Introduce el primer número entero:');
+    if (texto1 === null) return;
+    let texto2 = prompt('Introduce el segundo número entero:');
+    if (texto2 === null) return;
+    let primero = Number(texto1), segundo = Number(texto2);
+    if (texto1.trim() === '' || texto2.trim() === '' || !Number.isSafeInteger(primero) || !Number.isSafeInteger(segundo)) {
+      alert('Escribe dos números enteros válidos.'); return;
+    }
+    if (Math.abs(primero - segundo) > 30 && !confirm('Vas a abrir más de 30 mensajes. ¿Quieres continuar?')) return;
+    if (primero <= segundo) {
+      for (let numero = primero; numero <= segundo; numero++) alert(numero);
+    } else {
+      for (let numero = primero; numero >= segundo; numero--) alert(numero);
+    }
+  });
+</script></body></html>
