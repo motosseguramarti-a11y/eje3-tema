@@ -1,0 +1,12 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ejercicio 3 — Nota básica</title></head><body><h1>Ejercicio 3: Nota básica</h1><p>Introduce una nota del 0 al 10.</p><button id="iniciar">Comprobar nota</button><p><a href="index.html">Volver al índice</a></p><script>
+  document.getElementById('iniciar').addEventListener('click', function () {
+    let texto = prompt('Dime la nota del examen (0 a 10):');
+    if (texto === null) return;
+    let nota = Number(texto);
+    if (texto.trim() === '' || !Number.isFinite(nota) || nota < 0 || nota > 10) {
+      alert('Escribe una nota válida entre 0 y 10.'); return;
+    }
+    if (nota >= 5) { alert('El examen está aprobado.'); }
+    else { alert('El examen está suspenso.'); }
+  });
+</script></body></html>
