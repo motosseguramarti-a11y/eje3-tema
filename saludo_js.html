@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ejercicio 1 — Saludo</title></head>
+<body><h1>Ejercicio 1: Saludo en JavaScript</h1><p>Introduce tu nombre para recibir un saludo.</p><button id="saludar">Mostrar saludo</button><p><a href="index.html">Volver al índice</a></p>
+<script>
+  // JavaScript incorporado dentro del propio documento, como pide el ejercicio.
+  document.getElementById('saludar').addEventListener('click', function () {
+    let nombre = prompt('¿Cómo te llamas?');
+    if (nombre !== null && nombre.trim() !== '') {
+      alert('¡Hola, ' + nombre.trim() + '!');
+    }
+  });
+  // Para estudiar los errores de sintaxis en la consola (F12),
+  // prueba a quitar el // de la línea siguiente, recarga la página y mira Console:
+  // alert('Este paréntesis no está cerrado';
+</script></body></html>
